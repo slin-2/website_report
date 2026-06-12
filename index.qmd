@@ -1,0 +1,44 @@
+---
+title: ""
+page-layout: full
+---
+
+::: {.hero-text}
+# Sean Lin
+
+::: {.hero-tagline}
+Geography & GIS Specialist | Environmental Data Analyst
+:::
+
+::: {.hero-contact}
+Eugene, Oregon &nbsp;·&nbsp; [isamusaru@gmail.com](mailto:isamusaru@gmail.com) &nbsp;·&nbsp; (650) 200-5369
+:::
+:::
+
+:::
+
+## About Me
+
+I'm a Geography student at the University of Oregon, graduating in June 2026 with a concentration in Environmental Systems and GIS and a minor in Computer Information Technology. My academic work centers on spatial demography, climate and environmental data analysis, and cartographic design, with a growing technical toolkit spanning R, Python, ArcGIS Pro, ArcGIS Online, QGIS, and SQL.
+
+I also am a student worker working as a Tech Desk Analyst at the University of Oregon, where I support over 1,000 campus users and maintain the IT departments technical documentation.
+
+
+
+## Academic & Research Interests
+
+::: {.interest-grid}
+
+
+::: {.interest-card}
+### Environmental Science & Climate Systems
+:::
+
+::: {.interest-card}
+### Cartography & Geovisualization
+:::
+
+::: {.interest-card}
+### GIS Workflow & Automation
+:::
+

@@ -1,0 +1,75 @@
+---
+title: "CV"
+---
+
+<a class="download-button" href="files/Sean_Lin_Resume.pdf" download>Download PDF Resume</a>
+
+## Professional Summary
+
+Detail-oriented Geography student specializing in GIS and geospatial data analysis, with hands-on experience delivering high-quality technical support and managing sensitive data. Proven ability to resolve complex problems efficiently and collaborate across teams, seeking a role in environmental science or geospatial analysis.
+
+## Education
+
+::: {.cv-section}
+
+::: {.cv-entry-header}
+<span class="cv-entry-title">Bachelor of Science in Geography</span>
+<span class="cv-entry-date">Expected June 2026</span>
+:::
+::: {.cv-entry-sub}
+University of Oregon, Eugene, OR
+:::
+Concentrations: Environmental Systems & GIS · Minor: Computer Information Technology
+
+Relevant Coursework: GIScience I & II · Spatial Demography · Cartography · Climatology
+
+:::
+
+## Experience
+
+::: {.cv-section}
+
+::: {.cv-entry-header}
+<span class="cv-entry-title">Tech Desk Analyst</span>
+<span class="cv-entry-date">Aug 2023 – Present</span>
+:::
+::: {.cv-entry-sub}
+University of Oregon — User Support Services, Eugene, OR
+:::
+
+- Provide technical support to 1,000+ campus users via in-person, phone, and chat channels
+- Achieved the highest customer satisfaction rating across all campus departments
+- Resolved 90%+ of issues on first contact, including malware removal, adware cleanup, software configuration, and account issues
+- Educated users on best practices and troubleshooting to improve self-sufficiency and reduce repeat incidents
+- Maintained detailed records of all interactions using a ticketing system and collaborated with engineers to escalate complex issues
+- Maintain and update the university's support website database, ensuring accurate and accessible technical documentation
+
+:::
+
+::: {.cv-section}
+
+::: {.cv-entry-header}
+<span class="cv-entry-title">Office Assistant</span>
+<span class="cv-entry-date">May 2021 – Aug 2021</span>
+:::
+::: {.cv-entry-sub}
+Glaucoma Center of San Francisco, San Francisco, CA
+:::
+
+- Managed patient records and handled sensitive medical databases and information in strict compliance with HIPAA regulations
+
+:::
+
+## Skills
+
+::: {.skills-table}
+
+| Category | Skills |
+|---|---|
+| **GIS & Geospatial** | ArcGIS, ArcGIS Pro, ArcGIS Online, QGIS |
+| **Programming** | R (tidycensus, sf, tmap, ggplot2), Python, SQL, ArcGIS Arcade |
+| **Tools & Software** | Microsoft Office Suite, IT Ticketing Systems |
+| **Core Competencies** | Technical Troubleshooting, Customer Service, Team Collaboration |
+| **Languages** | English (Native), Japanese (Fluent), Mandarin (Fluent) |
+
+:::

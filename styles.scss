@@ -1,0 +1,68 @@
+/*-- scss:defaults --*/
+
+$theme: "cosmo" !default;
+
+// Color palette: warm cream background, deep terracotta/maroon accent, charcoal text
+$body-bg: #fdfbf7;
+$body-color: #2b2b2b;
+$link-color: #7a3b2e;
+$navbar-bg: #f5f0e6;
+$navbar-fg: #2b2b2b;
+$navbar-hl: #7a3b2e;
+
+$font-family-sans-serif: "Source Sans Pro", "Helvetica Neue", Arial, sans-serif;
+$font-family-serif: "Source Serif Pro", "Georgia", serif;
+$font-family-monospace: "Source Code Pro", monospace;
+
+$presets-heading-font: $font-family-serif;
+
+$h1-font-size: 2.4rem;
+$h2-font-size: 1.75rem;
+$h3-font-size: 1.35rem;
+
+$toc-color: #7a3b2e;
+$toc-active-border: #7a3b2e;
+
+/*-- scss:rules --*/
+
+body {
+  font-family: $font-family-serif;
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4 {
+  font-family: $font-family-serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: #3a2a23;
+}
+
+.navbar-title {
+  font-family: $font-family-serif;
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+
+h1.title {
+  border-bottom: 2px solid #e0d6c8;
+  padding-bottom: 0.4rem;
+  margin-bottom: 1.2rem;
+}
+
+.callout {
+  border-left-width: 4px;
+}
+
+code {
+  background-color: #f3eee5;
+}
+
+a {
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.15s ease-in-out;
+}
+
+a:hover {
+  border-bottom-color: $link-color;
+}

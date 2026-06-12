@@ -1,0 +1,40 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Sean Lin"
+  description: "Geography, GIS, and Environmental Data"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: cv.qmd
+        text: CV
+      - href: portfolio.qmd
+        text: "490 Portfolio: Portland MSA"
+    right:
+      - icon: envelope
+        href: mailto:isamusaru@gmail.com
+      - icon: github
+        href: https://github.com/slin-2
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    css: styles.css
+    toc: true
+    toc-location: right
+    fig-cap-location: bottom
+    mainfont: "Source Serif Pro"
+    monofont: "Source Code Pro"
+    fontsize: 1.05em
+    linkcolor: "#7a3b2e"
+    smooth-scroll: true
+
+execute:
+  freeze: auto
+  warning: false
+  message: false
